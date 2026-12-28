@@ -13,12 +13,12 @@ import HistoryPanel from './components/HistoryPanel'
 import { useLocalStorage } from './hooks/useLocalStorage'
 
 const DEFAULT_OPTIONS = [
-  'Pizza',
-  'Burger',
-  'Sushi',
-  'Pasta',
-  'Ramen',
-  'Tacos',
+  'hanni pham',
+  'chocopie',
+  'lemon tea',
+  'more lemon tea',
+  'forgive',
+  'die',
 ]
 
 export default function App() {
@@ -139,7 +139,7 @@ export default function App() {
           <div className="brand-icon">
             <Disc3 size={23} />
           </div>
-          spinly<span>.</span>
+          spinly
         </a>
 
         <div className="topbar-right">
@@ -151,7 +151,6 @@ export default function App() {
       <div className="workspace">
         <section className="wheel-section">
           <div className="section-heading">
-            <p className="eyebrow">RANDOM DECISION MAKER</p>
             <h1>Let the wheel decide.</h1>
             <p>
               Add your options, give it a spin, and see what happens.
@@ -179,7 +178,6 @@ export default function App() {
             onClick={spin}
             disabled={spinning || options.length < 2}
           >
-            <Sparkles size={19} />
             {spinning ? 'SPINNING...' : 'SPIN THE WHEEL'}
           </button>
 

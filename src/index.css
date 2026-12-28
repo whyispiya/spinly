@@ -40,7 +40,7 @@ button:disabled {
 }
 
 .topbar {
-  height: 82px;
+  height: 70px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -70,7 +70,7 @@ button:disabled {
   height: 39px;
   border-radius: 12px;
   color: white;
-  background: #6576da;
+  background: #beacd1;
 }
 
 .topbar-right {
@@ -81,18 +81,11 @@ button:disabled {
   color: #89909c;
 }
 
-.status-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #61b895;
-}
-
 .workspace {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 360px;
   gap: 55px;
-  padding: 55px 0 40px;
+  padding: 20px 0 40px;
 }
 
 .wheel-section {
